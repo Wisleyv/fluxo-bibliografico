@@ -1,6 +1,25 @@
 # Dicionário de leitura dos dados
 
-Versão corrente: `dados/analises/integracao_capes_20261116/elegibilidade/`. As pastas dos marcos anteriores preservam estados históricos e não devem ser somadas ao corpus atual.
+## Rodada de 28/12/2026
+
+[Base nacional](revisao_metodologia/recalculo_79/base/) e [indicadores](revisao_metodologia/recalculo_79/indicadores/) da revisão. Os dados regionais permanecem na integração de novembro.
+
+| Arquivo | Unidade e interpretação |
+|---|---|
+| Corpus nacional.csv | 7.741 obras incluídas, uma por `obra_id` |
+| Base de trabalho.csv | 7.779 IDs de partida, com o destino de cada um |
+| Pendentes 21.csv | Subconjunto temporariamente fora do cálculo |
+| Registro de decisoes.csv | 13.231 linhas históricas, inclusive os dois IDs absorvidos |
+| Proveniencia.csv | 14.423 ocorrências, ligadas ao destino após conciliação |
+| Historico 79.csv | Uma linha por `caso`. `obra_id` identifica a origem e `id_destino` permite seguir a consolidação. `recomendacao`, `decisao_aplicada` e `decisao_equipe` têm funções distintas |
+| Alteracoes por campo.csv | Comparação dos valores anteriores e aplicados por caso e campo |
+| Antes e depois.csv | Medidas de novembro, recálculo e variação absoluta |
+
+Os CSV usam UTF-8. O separador é ponto e vírgula na lista de conferência, nas decisões dos 79, no histórico, nas alterações por campo e em Antes e depois. Os demais CSV da revisão usam vírgula. Consulte o [roteiro](revisao_metodologia/) para a regra temporal e a contagem por fonte.
+
+## Referência de 16/11/2026
+
+`dados/analises/integracao_capes_20261116/elegibilidade/`. As pastas dos marcos anteriores preservam estados históricos e não devem ser somadas ao corpus atual.
 
 | Arquivo | Unidade / chave | Uso |
 |---|---|---|

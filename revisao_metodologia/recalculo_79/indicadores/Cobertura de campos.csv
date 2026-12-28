@@ -1,0 +1,19 @@
+﻿escopo,campo,estado,obras,denominador,percentual
+nacional,afiliação,conhecida,3021,7741,39.02596563751453
+nacional,afiliação,desconhecida,3237,7741,41.8163028032554
+nacional,afiliação,parcial,1483,7741,19.157731559230072
+nacional,tópico principal OpenAlex,Sim,7739,7741,99.97416354476165
+nacional,tópico principal OpenAlex,Não,2,7741,0.0258364552383413
+nacional,autoria informada,disponível,7716,7741,99.67704430952074
+nacional,todos os autores com identificador,disponível,7165,7741,92.5591008913577
+nacional,instituição mapeada,disponível,4224,7741,54.566593463376826
+nacional,país de afiliação mapeado,disponível,4224,7741,54.566593463376826
+goiano,afiliação,parcial,34,97,35.05154639175258
+goiano,afiliação,desconhecida,12,97,12.371134020618557
+goiano,afiliação,conhecida,51,97,52.577319587628864
+goiano,tópico principal OpenAlex,Sim,93,97,95.87628865979381
+goiano,tópico principal OpenAlex,Não,4,97,4.123711340206185
+goiano,autoria informada,disponível,97,97,100.0
+goiano,todos os autores com identificador,disponível,81,97,83.50515463917526
+goiano,instituição mapeada,disponível,83,97,85.56701030927834
+goiano,país de afiliação mapeado,disponível,83,97,85.56701030927834

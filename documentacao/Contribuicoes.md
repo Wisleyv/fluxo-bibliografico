@@ -7,3 +7,7 @@ O desenvolvimento utilizou agentes Codex integrados ao Visual Studio Code, orien
 Os registros históricos de testes e reconstrução documentam conferência operacional, sem equivaler a revisão científica independente ou revisão humana individual de todos os registros. A extensão da revisão científica humana e as contribuições para o artigo ainda devem ser registradas. A autoria do software não determina automaticamente a autoria do artigo ou de todos os conjuntos de dados.
 
 Consulte também a [nota metodológica](../Nota%20metodológica%20-%20uso%20de%20agentes%20de%20codificação.md).
+
+## Colaboração na revisão documental
+
+As [orientações para contribuição](../revisao_metodologia/README.md#contribuir-com-evidências) detalham a evidência necessária para revisar uma decisão. A rodada de 28/12/2026 registra o tratamento analítico dos 79 casos. Os campos de homologação pela equipe permanecem em aberto.

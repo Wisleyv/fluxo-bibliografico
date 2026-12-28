@@ -6,12 +6,12 @@
   "conta_destino": "Wisleyv",
   "nome_proposto": "fluxo-bibliografico",
   "idioma": "pt-BR",
-  "referencia_resultados": "integração CAPES 16/11/2026",
+  "referencia_resultados": "Revisão documental de 28/12/2026 sobre a integração CAPES de 16/11/2026",
   "licencas_componentes_proprios": [
     "MIT",
     "CC-BY-4.0"
   ],
-  "estado": "versão preparada para publicação; confirmação no registro externo de envio",
+  "estado": "Recálculo documental com 21 casos em aberto",
   "doi": null,
   "versao_publica": "v0.1.0",
   "url_publica": "https://github.com/Wisleyv/fluxo-bibliografico",
@@ -21,5 +21,11 @@
   "nota": "Nulos significam não informado ou não atribuído, não inexistência.",
   "afiliacao_na_publicacao": "sem afiliação institucional vinculada a este trabalho",
   "contato_publico": "https://github.com/Wisleyv",
-  "armazenamento_preferido": "GitHub; arquivos grandes como anexos de release, demais arquivos no repositorio"
+  "armazenamento_preferido": "GitHub; arquivos grandes como anexos de release, demais arquivos no repositorio",
+  "revisao_documental": {
+    "diretorio": "revisao_metodologia",
+    "obras_nacionais": 7741,
+    "obras_regionais": 97,
+    "corte_publicacao": "2026-11-08"
+  }
 }

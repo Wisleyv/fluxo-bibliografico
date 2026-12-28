@@ -1,5 +1,7 @@
 # Entrega final — produção científica sobre o PIBID
 
+> Referência histórica de novembro de 2026. A [revisão documental de dezembro](revisao_metodologia/README.md) apresenta o corpus de 7.741 obras e o procedimento de recálculo.
+
 Versão integrada CAPES de 16/11/2026. Este diretório é autossuficiente para consultar os resultados e reconstruir os produtos desde os corpora e decisões congelados. Não depende dos caminhos do computador de origem. Abra os arquivos após baixar a pasta inteira; mantenha sua estrutura. O ZIP reproduzível também pode ser extraído sozinho em outro diretório.
 
 ## Produtos para leitura e escrita do artigo

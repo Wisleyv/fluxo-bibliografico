@@ -1,0 +1,26 @@
+﻿fonte_a,fonte_b,obras_compartilhadas,denominador_corpus
+BDTD,BDTD,201,7741
+BDTD,Catálogo CAPES,8,7741
+BDTD,OpenAlex,200,7741
+BDTD,Portal CAPES,0,7741
+BDTD,SciELO,0,7741
+Catálogo CAPES,BDTD,8,7741
+Catálogo CAPES,Catálogo CAPES,9,7741
+Catálogo CAPES,OpenAlex,8,7741
+Catálogo CAPES,Portal CAPES,0,7741
+Catálogo CAPES,SciELO,0,7741
+OpenAlex,BDTD,200,7741
+OpenAlex,Catálogo CAPES,8,7741
+OpenAlex,OpenAlex,7739,7741
+OpenAlex,Portal CAPES,570,7741
+OpenAlex,SciELO,64,7741
+Portal CAPES,BDTD,0,7741
+Portal CAPES,Catálogo CAPES,0,7741
+Portal CAPES,OpenAlex,570,7741
+Portal CAPES,Portal CAPES,570,7741
+Portal CAPES,SciELO,22,7741
+SciELO,BDTD,0,7741
+SciELO,Catálogo CAPES,0,7741
+SciELO,OpenAlex,64,7741
+SciELO,Portal CAPES,22,7741
+SciELO,SciELO,65,7741

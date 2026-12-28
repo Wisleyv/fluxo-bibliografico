@@ -1,0 +1,14 @@
+{
+  "diretorio_nacional": "revisao_metodologia\\recalculo_79\\base",
+  "diretorio_regional": "dados\\analises\\integracao_capes_20261116\\elegibilidade",
+  "diretorio_indicadores_proposto": "revisao_metodologia\\recalculo_79\\indicadores",
+  "protocolo_adendo": "Protocolo de busca bibliométrica - v1.4 integração CAPES.md",
+  "script": "d02936c5a6ef7822ace67beafa94973dde76d0a8a3d0d2b6c622554d5b65f202",
+  "motor": "69fc19373760f8f3f1b8615b418517633bec0d3ecbef2d2d24a669d5df7ee62e",
+  "decisoes": "d938d1cccaf2fa39511adb9ff4ec9220b804be1242fb87b836819e61397bffda",
+  "insumos": {
+    "dados\\analises\\integracao_capes_20261116\\elegibilidade\\Corpus nacional.csv": "21a05ae708e1d8ac2533ae03f5318ad56eb3d8571b8023ac45de85a513d7dfb0",
+    "dados\\analises\\integracao_capes_20261116\\elegibilidade\\Registro de decisoes.csv": "305be8b501c97a86d62f77adf8d29bed542ccfd093c1aba7558e4fc09d191629",
+    "dados\\analises\\integracao_capes_20261116\\elegibilidade\\Proveniencia.csv": "1802669abf814641606dc9b479e162e3c88260d18c28ed932ad19f54381750d2"
+  }
+}

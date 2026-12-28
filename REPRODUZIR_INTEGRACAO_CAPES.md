@@ -1,5 +1,7 @@
 # Reconstrução da entrega após integração CAPES
 
+> Referência histórica de novembro de 2026. A [revisão documental de dezembro](revisao_metodologia/README.md) apresenta o corpus de 7.741 obras e o procedimento de recálculo.
+
 Esta é a instrução da versão incremental. `REPRODUZIR_MARCO5.md` documenta a versão anterior, que permanece preservada. Não executar coletores nem usar os comandos antigos sem manifesto para reconstruir a versão CAPES.
 
 Pré-requisitos utilizados: Python 3.10.11, openpyxl 3.1.5 (`requirements-marco5.txt`), Windows e Microsoft Excel por COM. Os executáveis não são distribuídos. O fluxo openpyxl/Excel foi autorizado pelo usuário como alternativa ao runtime indisponível da skill. Não há dependência de rede, Pillow ou PyMuPDF para reconstruir a entrega.

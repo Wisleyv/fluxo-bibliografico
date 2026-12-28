@@ -1,5 +1,7 @@
 # Aceites das interpretações — revisão dirigida
 
+> Referência histórica de novembro de 2026. A [revisão documental de dezembro](../revisao_metodologia/README.md) apresenta o corpus de 7.741 obras e o procedimento de recálculo.
+
 Registro dos aceites expressos pelo interlocutor no chat, em 17/11/2026. Não equivale à confirmação nominal de revisão por todos os autores ou à leitura individual das obras.
 
 1. Participação de Goiás: aceita a interpretação de 196/7.779 (2,52%) e 67/3.459 (1,94%) como frações observadas com afiliação goiana identificada, com participação total não estimável e contexto tratado separadamente.
