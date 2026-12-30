@@ -6,8 +6,10 @@ authors:
   - family-names: Vilela
     given-names: Wisley
     orcid: "https://orcid.org/0000-0002-0347-1778"
+  - family-names: Martins
+    given-names: Vanéria Paula Sousa
 url: "https://wisley.net"
-abstract: "Fluxo computacional desenvolvido por Wisley Vilela, com aplicação documentada à pesquisa sobre o PIBID orientada pelas diretrizes de Vanéria Paula Sousa Martins."
+abstract: "Fluxo computacional de Wisley Vilela e Vanéria Paula Sousa Martins, com aplicação documentada à pesquisa sobre o PIBID."
 keywords:
   - bibliometria
   - registros bibliográficos
