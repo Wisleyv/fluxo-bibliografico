@@ -3,7 +3,7 @@
 **Versão:** 1.0  
 **Data:** 15 de novembro de 2026  
 **Situação:** proposta para aprovação metodológica e execução  
-**Documento canônico:** [Vaneria.txt](./Vaneria.txt)
+**Documento canônico:** [QUESTOES.md](./QUESTOES.md)
 
 ## 1. Finalidade
 

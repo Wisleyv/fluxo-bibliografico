@@ -73,7 +73,7 @@ def main():
     if OUT.exists() and '--atualizar' not in sys.argv:raise FileExistsError('Preservar rodada existente; usar --atualizar somente para reconstruir seus produtos.')
     inputs=[M2/'Corpus nacional.csv',M2/'Registro de decisoes.csv',M2/'Proveniencia.csv',
             M3/'Corpus goiano.csv',M3/'Decisoes regionais.csv',M3/'Proveniencia regional.csv',M3/'Tres eixos.csv',
-            M3/'Pendencias regionais.csv',ROOT/'Vaneria.txt',ROOT/'Plano de ação - realinhamento da coleta e análise.md',
+            M3/'Pendencias regionais.csv',ROOT/'QUESTOES.md',ROOT/'Plano de ação - realinhamento da coleta e análise.md',
             ROOT/'Protocolo de busca bibliométrica - v1.3 fechamento nacional.md']
     if MANIFEST:
         inputs += [MANIFEST,ROOT/RUN['protocolo_adendo'],ROOT/'dados/brutos/portal-capes/portal-capes__nacional-filtrado__20261116__RIS.ris']

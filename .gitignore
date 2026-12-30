@@ -10,3 +10,56 @@ __pycache__/
 /dados/brutos/catalogo-capes/catalogo-capes__catalogo-2024__20261108T150417015445-0300__CSV.csv
 /dados/normalizados/registros_normalizados__20261108T205625-0300__828bdff7.csv
 *.download
+
+# Material editorial e comunicações privadas
+*.doc
+*.docx
+*.odt
+*.rtf
+*.eml
+*.msg
+*.pdf
+!dados/entregas/*/previews/G*.pdf
+*.zip
+!dados/brutos/**/*.zip
+Vaneria.txt
+[Pp]arecer*
+[Mm]anuscrito*
+[Aa]rtigo.*
+[Cc]apitulo PIBID*
+[Bb]ibliometria PIBID*
+[Nn]ota a autora*
+[Hh]istorico do artigo*
+[Cc]orrespondencia*/
+[Cc]orrespondência*/
+[Dd]iscuss*/*
+[Cc]otejamento/
+[Ff]inaliza*/
+revisao_textual/
+revisao_integrada/
+confiabilidade/
+documentacao/*artigo*
+documentacao/Aceites das interpretacoes.md
+/revisao_metodologia/*
+!/revisao_metodologia/README.md
+!/revisao_metodologia/casos_para_conferencia.csv
+!/revisao_metodologia/validacao_79/
+!/revisao_metodologia/recalculo_79/
+[Aa]rtigo *
+[Aa]rtigo_*
+[Cc]orrespond*ncia*autor*
+[Dd]iscuss*.md
+[Ee]mail*
+[Cc]arta *autor*
+[Rr]evisão textual/
+[Rr]evisão integrada/
+[Pp]rodução científica sobre o PIBID*
+/revisao_metodologia/recalculo_79/*.md
+!/revisao_metodologia/recalculo_79/Resultados e pendencias.md
+[Cc]orrespond*ncia*.md
+[Dd]i*logo*autor*
+[Rr]evisao textual/
+[Rr]evisao integrada/
+[Cc]oment*autor*
+[Cc]apítulo PIBID*
+[Hh]istórico do artigo*

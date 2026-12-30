@@ -4,7 +4,7 @@ Data da avaliação e coleta informada pelo usuário: **16/11/2026**. Insumo: [C
 
 ## Parecer
 
-Recomenda-se integrar a exportação como nova rodada de recuperação do **Portal de Periódicos CAPES**, fonte expressamente prevista em [Vaneria.txt](../../../Vaneria.txt). A contribuição principal demonstrada é ampliar a proveniência e a medição de cobertura da fonte originalmente prevista, além de permitir revisar identidades e possíveis lacunas. A contribuição em **novas obras elegíveis ainda não está determinada**. Não se devem somar 675 ao total nacional ou substituir por esse RIS as fontes já utilizadas.
+Recomenda-se integrar a exportação como nova rodada de recuperação do **Portal de Periódicos CAPES**, fonte expressamente prevista em [QUESTOES.md](../../../QUESTOES.md). A contribuição principal demonstrada é ampliar a proveniência e a medição de cobertura da fonte originalmente prevista, além de permitir revisar identidades e possíveis lacunas. A contribuição em **novas obras elegíveis ainda não está determinada**. Não se devem somar 675 ao total nacional ou substituir por esse RIS as fontes já utilizadas.
 
 O arquivo não demonstra completude do Portal nem da produção nacional. A URL informada contém a expressão temática, intervalo 2007:2026, `source=all`, `num=30`, `page=23`, **Artigo/Editorial** e **`national_production=1`**. Portanto, a recuperação entregue é filtrada por tipos e pelo atributo de produção nacional da interface. Esses filtros não foram especificados como restrições gerais na busca temática de `Vaneria.txt` e não equivalem à definição nacional aprovada, que não exige metadado geográfico. O lote é admissível como fonte complementar/documentada; não deve impor seus filtros retroativamente ao corpus inteiro.
 

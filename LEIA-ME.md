@@ -16,7 +16,7 @@ Versão integrada CAPES de 16/11/2026. Este diretório é autossuficiente para c
 
 ## Revisão por partes
 
-1. **Fundamentos e decisões:** `Vaneria.txt`, protocolos v1.3/v1.4, planos e aceites na raiz. Documentos históricos mantêm seus estados originais: não são instruções para substituir os resultados atuais.
+1. **Fundamentos e decisões:** `QUESTOES.md`, protocolos v1.3/v1.4, planos e aceites na raiz. Documentos históricos mantêm seus estados originais: não são instruções para substituir os resultados atuais.
 2. **Dados abertos e rastreabilidade:** [corpora, proveniências, decisões e pendências em CSV](dados/analises/integracao_capes_20261116/elegibilidade/). O [dicionário](DICIONARIO_DOS_DADOS.md) explica unidades e chaves; o [catálogo de campos](CATALOGO_CSV.csv) informa cabeçalhos e contagens. CSV usa vírgula e UTF-8, com ou sem marcador BOM; células vazias não significam ausência do fenômeno.
 3. **Cobertura e indicadores:** [tabelas atuais](dados/analises/integracao_capes_20261116/indicadores/) e [matrizes](dados/entregas/marco5_capes_20261116/matriz/). Fontes sobrepostas não são aditivas.
 4. **Evidência qualitativa:** `Tres eixos.csv`, materiais locais e decisões regionais; use fonte, localização e estado da evidência. Não presumir leitura integral de todas as obras.

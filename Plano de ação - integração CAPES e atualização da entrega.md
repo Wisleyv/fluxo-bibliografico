@@ -4,7 +4,7 @@
 
 ## Objetivo e abordagem
 
-Integrar o [novo RIS CAPES](dados/CAPES-concatenado.ris) à pesquisa prevista em [Vaneria.txt](Vaneria.txt), preservando identidades, decisões, proveniências e análises já sustentadas. Adotar **integração incremental por obra**, com o OpenAlex e as demais fontes existentes mantidos no acervo, e o Portal CAPES registrado como fonte própria de recuperação.
+Integrar o [novo RIS CAPES](dados/CAPES-concatenado.ris) à pesquisa prevista em [QUESTOES.md](QUESTOES.md), preservando identidades, decisões, proveniências e análises já sustentadas. Adotar **integração incremental por obra**, com o OpenAlex e as demais fontes existentes mantidos no acervo, e o Portal CAPES registrado como fonte própria de recuperação.
 
 Não substituir o corpus nacional pelos resultados CAPES, não restringir o corpus à interseção CAPES–OpenAlex e não somar registros como novas obras. A CAPES já era fonte prevista e utilizada parcialmente; a novidade é uma rodada de recuperação mais ampla, não uma mudança geral dos critérios acadêmicos ou temáticos.
 
@@ -92,7 +92,7 @@ O lote tem 359 títulos que satisfazem a regra temática preliminar existente e 
 
 **Comparação Goiás–Brasil:** recalcular numeradores e denominadores no mesmo corpus e período. Os valores **196/7.780 (2,52%)** e **67/3.459 (1,94%)** são a linha de base anterior, não resultados da integração. Só mantê-los na nova entrega se a reconciliação demonstrar que não mudaram; caso contrário, exibir antes/depois e motivo. Continuar chamando-os de frações observadas de afiliação goiana identificada. A participação total permanece não estimável enquanto a recuperação/afiliação incompletas não permitirem outra conclusão. Contexto continua separado de afiliação.
 
-**Síntese:** atualizar as seis subquestões na mesma ordem de `Vaneria.txt`, somente onde composição, evidência ou indicador mudou; referenciar o delta. Preservar as limitações e conferir o estado das 871 pendências regionais e da dúvida artigo/capítulo, sem presumir que este lote as resolveu.
+**Síntese:** atualizar as seis subquestões na mesma ordem de `QUESTOES.md`, somente onde composição, evidência ou indicador mudou; referenciar o delta. Preservar as limitações e conferir o estado das 871 pendências regionais e da dúvida artigo/capítulo, sem presumir que este lote as resolveu.
 
 **Conclusão:** tabelas de cobertura e indicadores reconciliadas ao novo corpus; estados consolidado no corpus observado, parcial e não estimável explícitos.
 

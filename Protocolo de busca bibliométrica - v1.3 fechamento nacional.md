@@ -1,12 +1,12 @@
 # Protocolo bibliométrico — v1.3: fechamento nacional
 
-Referência: execução posterior ao aceite do Marco 0 e à primeira consolidação do Marco 2. A v1.1 e a minuta v1.2 permanecem preservadas. Esta versão incorpora a instrução explícita do usuário nesta conversa e rege a rodada em `dados/analises/marco2_fechamento/`.
+Referência: execução posterior ao aceite do Marco 0 e à primeira consolidação do Marco 2. A v1.1 e a minuta v1.2 permanecem preservadas. Esta versão rege a rodada em `dados/analises/marco2_fechamento/`.
 
 ## Interpretação nacional aprovada
 
 “Produção brasileira” designa o conjunto nacional de obras elegíveis sobre o PIBID recuperadas pelas fontes previstas, com o OpenAlex como fonte operacional principal e as fontes complementares aprovadas. Afiliação ou metadado geográfico brasileiro não é condição necessária de inclusão. Goiás é um recorte com contexto e afiliação separados, sem converter ausência de informação em negativo.
 
-Essa interpretação é compatível com o objetivo e com a busca temática nacional de `Vaneria.txt`. Sua última passagem prevê classificação posterior por instituição, UF e região; não impõe um filtro prévio obrigatório por país de afiliação. Não foi identificada incompatibilidade explícita. A definição não transforma todos os resultados recuperados em obras elegíveis: tema, natureza acadêmica, publicação e identidade continuam necessários.
+Essa interpretação é compatível com o objetivo e com a busca temática nacional de `QUESTOES.md`. Sua última passagem prevê classificação posterior por instituição, UF e região; não impõe um filtro prévio obrigatório por país de afiliação. Não foi identificada incompatibilidade explícita. A definição não transforma todos os resultados recuperados em obras elegíveis: tema, natureza acadêmica, publicação e identidade continuam necessários.
 
 ## Critérios preservados
 

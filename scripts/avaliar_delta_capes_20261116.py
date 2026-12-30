@@ -53,7 +53,7 @@ def main():
     if OUT.exists() and '--atualizar' not in sys.argv:raise FileExistsError('Etapa existente; --atualizar refaz somente os arquivos desta etapa.')
     paths=[BASE/n for n in ('Registro de decisoes.csv','Corpus nacional.csv','Proveniencia vinculada.csv','Registros CAPES integrados.csv','Pendencias CAPES.csv','Ponte de identidades.csv')]
     paths += [A/'marco3'/n for n in ('Decisoes regionais.csv','Corpus goiano.csv','Proveniencia regional.csv','Tres eixos.csv','Pendencias regionais.csv')]
-    paths += [A/'openalex_busca_restrita_20261115.csv',ROOT/'dados/CAPES-concatenado.ris',ROOT/'Vaneria.txt',ROOT/'Protocolo de busca bibliométrica - v1.3 fechamento nacional.md']
+    paths += [A/'openalex_busca_restrita_20261115.csv',ROOT/'dados/CAPES-concatenado.ris',ROOT/'QUESTOES.md',ROOT/'Protocolo de busca bibliométrica - v1.3 fechamento nacional.md']
     paths += [ROOT/'Protocolo de busca bibliométrica - v1.4 integração CAPES.md']
     hashes={str(p.relative_to(ROOT)):sha(p) for p in paths}
     assert sha(paths[12])==sha(ROOT/'dados/brutos/portal-capes/portal-capes__nacional-filtrado__20261116__RIS.ris')

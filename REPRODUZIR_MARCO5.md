@@ -4,7 +4,7 @@ Os corpora congelados são insumos de reconstrução, não o resultado de uma no
 
 Pré-requisitos utilizados: Python 3.10.11, openpyxl 3.1.5, Windows e Microsoft Excel por COM. As dependências Python estão em `requirements-marco5.txt`; o Excel não é distribuído no pacote. O uso de openpyxl/Excel como alternativa à skill foi autorizado explicitamente pelo usuário nesta sessão. Não se requer Pillow, PyMuPDF, serviço externo ou nova coleta.
 
-Extrair o ZIP em um diretório novo, preservando os caminhos. A raiz extraída deve conter este arquivo, `Vaneria.txt`, `scripts` e `dados`. Antes de reconstruir, conferir `dados/entregas/marco5/Inventario.csv`: cada linha informa caminho relativo, tamanho e SHA-256. O próprio inventário não contém seu próprio hash. O hash do ZIP está no arquivo externo `Verificacao do pacote.json`.
+Extrair o ZIP em um diretório novo, preservando os caminhos. A raiz extraída deve conter este arquivo, `QUESTOES.md`, `scripts` e `dados`. Antes de reconstruir, conferir `dados/entregas/marco5/Inventario.csv`: cada linha informa caminho relativo, tamanho e SHA-256. O próprio inventário não contém seu próprio hash. O hash do ZIP está no arquivo externo `Verificacao do pacote.json`.
 
 ## Reconstrução dos produtos finais e dos indicadores
 

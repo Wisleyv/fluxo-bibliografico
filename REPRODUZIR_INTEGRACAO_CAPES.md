@@ -6,7 +6,7 @@ Esta é a instrução da versão incremental. `REPRODUZIR_MARCO5.md` documenta a
 
 Pré-requisitos utilizados: Python 3.10.11, openpyxl 3.1.5 (`requirements-marco5.txt`), Windows e Microsoft Excel por COM. Os executáveis não são distribuídos. O fluxo openpyxl/Excel foi autorizado pelo usuário como alternativa ao runtime indisponível da skill. Não há dependência de rede, Pillow ou PyMuPDF para reconstruir a entrega.
 
-Extrair o pacote em uma pasta nova preservando os caminhos. A raiz deve conter `scripts/`, `dados/`, `Vaneria.txt` e este documento. O inventário está em `dados/entregas/marco5_capes_20261116/Inventario.csv`: cada membro tem caminho, tamanho e SHA-256. O próprio inventário não contém seu próprio hash. O checksum do ZIP é disponibilizado externamente em `Verificacao do pacote.json`; a conferência dos membros pelo inventário independe desse arquivo externo.
+Extrair o pacote em uma pasta nova preservando os caminhos. A raiz deve conter `scripts/`, `dados/`, `QUESTOES.md` e este documento. O inventário está em `dados/entregas/marco5_capes_20261116/Inventario.csv`: cada membro tem caminho, tamanho e SHA-256. O próprio inventário não contém seu próprio hash. O checksum do ZIP é disponibilizado externamente em `Verificacao do pacote.json`; a conferência dos membros pelo inventário independe desse arquivo externo.
 
 ## Executar na raiz extraída
 

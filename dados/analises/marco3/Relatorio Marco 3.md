@@ -15,7 +15,7 @@ Rodada local de 15/11/2026. **Marco 3 concluído até o limite das evidências a
 
 ## Fundamentos e insumos reaproveitados
 
-Foram usados [Vaneria.txt](../../../Vaneria.txt), o [plano de realinhamento](../../../Plano%20de%20a%C3%A7%C3%A3o%20-%20realinhamento%20da%20coleta%20e%20an%C3%A1lise.md), o [protocolo v1.3](../../../Protocolo%20de%20busca%20bibliom%C3%A9trica%20-%20v1.3%20fechamento%20nacional.md) e as decisões incorporadas à [base técnica](../triagem_criterio_defesa_20261115.xlsx). Os documentos e resultados anteriores não foram sobrescritos.
+Foram usados [QUESTOES.md](../../../QUESTOES.md), o [plano de realinhamento](../../../Plano%20de%20a%C3%A7%C3%A3o%20-%20realinhamento%20da%20coleta%20e%20an%C3%A1lise.md), o [protocolo v1.3](../../../Protocolo%20de%20busca%20bibliom%C3%A9trica%20-%20v1.3%20fechamento%20nacional.md) e as decisões incorporadas à [base técnica](../triagem_criterio_defesa_20261115.xlsx). Os documentos e resultados anteriores não foram sobrescritos.
 
 Do Marco 2 foram reaproveitados os componentes confirmados, as proveniências e o estado das relações, em `dados/analises/marco2_fechamento/Registro de decisoes.csv`, `Proveniencia.csv` e `Estado de todas as relacoes.csv`. Não se reabriu a conciliação nacional inteira. Os seis insumos técnicos congelados têm SHA-256 em [Auditoria inicial.json](Auditoria%20inicial.json); foram reconferidos sem alteração ao final.
 

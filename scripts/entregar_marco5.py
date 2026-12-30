@@ -299,7 +299,7 @@ def prepare():
     basefiles={p for folder in {M2,M3,M4} for p in folder.iterdir() if p.is_file() and p.suffix in ('.csv','.json','.md')}
     if MANIFEST:
         basefiles.update(p for p in (M2.parent/'conciliacao').iterdir() if p.is_file() and p.suffix in ('.csv','.json','.md'))
-        basefiles.update([ROOT/'dados/CAPES-concatenado.ris',ROOT/RUN['protocolo_adendo'],ROOT/'Vaneria.txt',ROOT/'dados/analises/marco3/Materiais locais.csv'])
+        basefiles.update([ROOT/'dados/CAPES-concatenado.ris',ROOT/RUN['protocolo_adendo'],ROOT/'QUESTOES.md',ROOT/'dados/analises/marco3/Materiais locais.csv'])
     with zipfile.ZipFile(OUT/'Base tecnica PIBID.zip','w',zipfile.ZIP_DEFLATED,compresslevel=4) as z:
         base_note=('# Base técnica separada\n\nDados e decisões preservados dos marcos 2–4, com proveniência, evidências e pendências. '+WARN+f'\n\nFrações observadas: {GN}/{N} (2,52%), publicação 2007–08/11/2026; {GC}/{NC} (1,94%), publicação 2020–08/11/2026, sempre dentro do corpus nacional operacional. Participação total não estimável. Contexto e afiliação são dimensões distintas.\n\nEstado dos indicadores: '+str((M4/'Estado dos indicadores.csv').relative_to(ROOT))+'. Este ZIP contém a base técnica; o pacote completo de reconstrução é entregue separadamente.\n')
         if MANIFEST:base_note+='\nVersão corrente dos corpora: '+str(M2.relative_to(ROOT))+'. A pasta conciliacao preserva a fase anterior. CAPES: 647 IDs coincidentes; 665 vínculos bibliográficos; 509 obras elegíveis no novo lote e 571 na união de rodadas; 675 ocorrências inventariadas, dez provisórias sem inclusão automática. Não é completude do Portal.\n'
@@ -363,7 +363,7 @@ def package():
     paths=set()
     for folder in ('scripts','tests','dados/analises','dados/brutos','dados/logs','dados/triagem'):
         paths.update(p for p in (ROOT/folder).rglob('*') if p.is_file() and '__pycache__' not in p.parts)
-    paths.update(ROOT.glob('*.md'));paths.add(ROOT/'Vaneria.txt')
+    paths.update(ROOT.glob('*.md'));paths.add(ROOT/'QUESTOES.md')
     from scripts.construir_corpus_marco2 import NORMAL
     paths.add(NORMAL)
     for pattern in ('*.ris','*.csv','*.zip'):paths.update(ROOT.glob(pattern))

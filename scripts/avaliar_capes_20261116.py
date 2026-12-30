@@ -38,7 +38,7 @@ def main():
     m2=A/'marco2_fechamento';m3=A/'marco3'
     inputs=[SOURCE,m2/'Registro de decisoes.csv',m2/'Proveniencia.csv',m2/'Corpus nacional.csv',
             m3/'Decisoes regionais.csv',m3/'Proveniencia regional.csv',m3/'Corpus goiano.csv',
-            A/'openalex_busca_restrita_20261115.csv',ROOT/'Vaneria.txt',ROOT/'Protocolo de busca bibliométrica - v1.3 fechamento nacional.md']
+            A/'openalex_busca_restrita_20261115.csv',ROOT/'QUESTOES.md',ROOT/'Protocolo de busca bibliométrica - v1.3 fechamento nacional.md']
     hashes={str(p.relative_to(ROOT)):sha(p) for p in inputs}
     units={r['obra_id']:r for r in read(inputs[1])};prov=read(inputs[2]);node={p['registro']:p['obra_id'] for p in prov}
     oa={r['openalex_id']:r for r in read(inputs[7])};regional={r['obra_id']:r for r in read(inputs[4])}

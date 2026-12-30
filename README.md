@@ -23,7 +23,7 @@ A integração CAPES e seus produtos, inclusive as planilhas e os gráficos abai
 
 ## Uso do Fluxo Bibliográfico como base empírica
 
-A versão 0.1.0 registra a infraestrutura empírica utilizada na investigação sobre a produção científica relativa ao PIBID no Brasil e em Goiás. O repositório documenta a passagem entre as questões do [documento canônico](Vaneria.txt), a recuperação dos registros, a constituição dos corpora, a produção dos indicadores e a organização das evidências qualitativas. Essa cadeia permite relacionar cada afirmação ao seu escopo, às decisões que a sustentam e às limitações conhecidas.
+A versão 0.2.0 registra a infraestrutura empírica utilizada na investigação sobre a produção científica relativa ao PIBID no Brasil e em Goiás. O repositório documenta a passagem entre as questões do [documento canônico](QUESTOES.md), a recuperação dos registros, a constituição dos corpora, a produção dos indicadores e a organização das evidências qualitativas. Essa cadeia permite relacionar cada afirmação ao seu escopo, às decisões que a sustentam e às limitações conhecidas.
 
 ### Estrutura da composição empírica
 
@@ -38,7 +38,7 @@ O corpus nacional sustenta o panorama bibliométrico; o corpus regional e suas 2
 
 | Componente | Produtos de referência | Função empírica |
 |---|---|---|
-| Delineamento e método | [Documento canônico](Vaneria.txt), [relatório metodológico](dados/entregas/marco5_capes_20261116/Relatorio%20metodologico.md) e [revisão documental](revisao_metodologia/) | Documentam questões, fontes, períodos, critérios, unidade de análise, conciliação, elegibilidade e datas de corte e coleta. |
+| Delineamento e método | [Documento canônico](QUESTOES.md), [relatório metodológico](dados/entregas/marco5_capes_20261116/Relatorio%20metodologico.md) e [revisão documental](revisao_metodologia/) | Documentam questões, fontes, períodos, critérios, unidade de análise, conciliação, elegibilidade e datas de corte e coleta. |
 | Resultados | [Tabelas recalculadas](revisao_metodologia/recalculo_79/indicadores/) e [histórico por campo](<revisao_metodologia/recalculo_79/Alteracoes por campo.csv>) | Permitem examinar as contagens e as correções aplicadas. |
 | Discussão | [Evidências dos eixos](dados/analises/integracao_capes_20261116/indicadores/Evidencias%20dos%20eixos.csv) e tabelas temáticas relacionadas | Ligam as frequências às sínteses, fontes e localizações das evidências por obra e eixo. |
 | Considerações e limites | Relatório metodológico, síntese e arquivos de pendências e cobertura | Delimitam o que está sustentado, o que permanece parcial ou não estimável e quais questões emergem das lacunas. |
@@ -74,7 +74,7 @@ Em outras pesquisas bibliométricas, a arquitetura pode ser reutilizada como mod
 
 ## Método e execução
 
-As perguntas e os eixos derivam de `Vaneria.txt`. A unidade nacional é a obra acadêmica única elegível; ocorrências em fontes sobrepostas não são somadas como novas obras. Contexto goiano e afiliação goiana são dimensões distintas. Os critérios e as conciliações estão nos protocolos v1.3/v1.4, no relatório integrado e nas fichas da revisão de dezembro.
+As perguntas e os eixos derivam de `QUESTOES.md`. A unidade nacional é a obra acadêmica única elegível; ocorrências em fontes sobrepostas não são somadas como novas obras. Contexto goiano e afiliação goiana são dimensões distintas. Os critérios e as conciliações estão nos protocolos v1.3/v1.4, no relatório integrado e nas fichas da revisão de dezembro.
 
 Corte de publicação nacional: 08/11/2026; coleta OpenAlex: 15/11/2026; exportação CAPES: 16/11/2026. Scripts operam sobre dados e decisões arquivados. Não executar coletores para reconstruir produtos.
 
@@ -90,15 +90,15 @@ Persistem 871 pendências regionais, quatro inclusões pelo ano de defesa, dúvi
 
 ## Contribuições e uso de IA
 
-Wisley Vilela desenvolveu o fluxo computacional, com apoio de agentes Codex no VS Code. Vanéria Paula Sousa Martins forneceu as diretrizes básicas da pesquisa. Consulte a [declaração de contribuições](documentacao/Contribuicoes.md). Em novembro, as seis interpretações foram apreciadas pelo interlocutor, conforme o [registro de aceites](documentacao/Aceites%20das%20interpretacoes.md). Esse aceite não abrange a rodada de dezembro.
+Wisley Vilela desenvolveu o fluxo computacional, com apoio de agentes Codex no VS Code. Vanéria Paula Sousa Martins forneceu as diretrizes básicas da pesquisa. Consulte a [declaração de contribuições](documentacao/Contribuicoes.md).
 
 ## Como citar
 
 Para identificar os dados revisados, registre a data da rodada (28/12/2026) e o commit consultado. A versão do software abaixo é a referência histórica da integração.
 
-VILELA, Wisley. *Fluxo bibliográfico: coleta, conciliação e análise de registros bibliográficos*. Versão 0.1.0. https://github.com/Wisleyv/fluxo-bibliografico .
+VILELA, Wisley. *Fluxo bibliográfico: coleta, conciliação e análise de registros bibliográficos*. Versão 0.2.0. https://github.com/Wisleyv/fluxo-bibliografico .
 
-[Arquivo BibTeX para baixar](citacao.bib). Metadados também disponíveis em [CITATION.cff](CITATION.cff). A referência identifica a versão 0.1.0; não há DOI atribuído. A citação do software não substitui a citação dos conjuntos de dados e das fontes.
+[Arquivo BibTeX para baixar](citacao.bib). Metadados também disponíveis em [CITATION.cff](CITATION.cff). A referência identifica a versão 0.2.0; não há DOI atribuído. A citação do software não substitui a citação dos conjuntos de dados e das fontes.
 
 ## Licenças e divulgação
 
@@ -107,3 +107,7 @@ Licenças autorizadas: MIT para scripts próprios; CC BY 4.0 para documentação
 ## Dados grandes no próprio GitHub
 
 Os [arquivos externos da v0.1.0](RECUPERAR_DADOS.md) pertencem ao fluxo histórico. O recálculo documental usa os insumos versionados neste repositório.
+
+## Integridade da v0.2.0
+
+O [manifesto](MANIFESTO_SHA256.csv) cobre os arquivos versionados, exceto o próprio manifesto e seu checksum. O inventário candidato lista os arquivos anteriores à geração desses três controles. Os inventários internos das rodadas de novembro descrevem os pacotes originais. O documento de origem foi substituído pelas [seis questões de pesquisa](QUESTOES.md). Os hashes históricos desse documento não se aplicam ao extrato público. A [reprodução de dezembro](revisao_metodologia/README.md) independe dele.

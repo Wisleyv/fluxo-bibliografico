@@ -8,7 +8,7 @@ Esta minuta executa a preparação do Marco 0 do `Plano de ação - realinhament
 
 ## Objetivos e unidades
 
-Conservar os dois movimentos de `Vaneria.txt`: panorama brasileiro de 2007–2026 e revisão de escopo goiana de 2020–2026. Propõe-se obra acadêmica única como unidade final, com múltiplos registros de origem preservados. Linhas exportadas, registros OpenAlex e pares de correspondência são unidades técnicas diferentes; não representam automaticamente obras elegíveis únicas.
+Conservar os dois movimentos de `QUESTOES.md`: panorama brasileiro de 2007–2026 e revisão de escopo goiana de 2020–2026. Propõe-se obra acadêmica única como unidade final, com múltiplos registros de origem preservados. Linhas exportadas, registros OpenAlex e pares de correspondência são unidades técnicas diferentes; não representam automaticamente obras elegíveis únicas.
 
 A definição operacional de produção brasileira ainda deve ser fechada antes da consolidação nacional: não confundir idioma, país do periódico, tema brasileiro, contexto da pesquisa e afiliação brasileira. A consulta executada não aplicou filtro de país. Propõe-se registrar essas dimensões e aprovar a regra nacional antes de classificar obras como brasileiras; não aplicar agora um filtro de afiliação que descarte silenciosamente obras com afiliação ausente.
 
@@ -34,7 +34,7 @@ A mudança de fonte altera cobertura, campos pesquisáveis, tipos, metadados, da
 
 ## Recorte regional e elegibilidade
 
-Manter a consulta regional de referência `(PIBID OR "Programa Institucional de Bolsa de Iniciação à Docência") AND ("Goiás" OR "goiano" OR "goiana")` e a complementação por IES/contextos prevista em `Vaneria.txt`. Os sinais são instrumentos de recuperação e priorização, não decisões de elegibilidade nem universo exaustivo.
+Manter a consulta regional de referência `(PIBID OR "Programa Institucional de Bolsa de Iniciação à Docência") AND ("Goiás" OR "goiano" OR "goiana")` e a complementação por IES/contextos prevista em `QUESTOES.md`. Os sinais são instrumentos de recuperação e priorização, não decisões de elegibilidade nem universo exaustivo.
 
 A regra contexto **ou** afiliação goiana está documentada no plano de análise, seção 7, como decisão informada em 15/11. Preservar campos separados: contexto em Goiás não prova afiliação; instituição associada à tese não prova afiliação da autoria. Essa regra regional não resolve a atribuição de coautoria nem o denominador nacional.
 

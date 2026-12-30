@@ -4,7 +4,7 @@
 
 Release de referência: https://github.com/Wisleyv/fluxo-bibliografico/releases/tag/v0.1.0 . Links diretos dos anexos em `dados_release.json`.
 
-Os dois CSVs descritos em `dados_release.json` serão anexos de uma release no próprio GitHub. Não serão incluídos no download do código-fonte. Não exigem Git LFS. Depois da publicação, baixe os dois anexos da mesma release correspondente ao código e execute:
+A v0.2.0 reutiliza os dois CSVs da v0.1.0 apenas para o fluxo histórico. Baixe os anexos pelos links de `dados_release.json` e execute o comando abaixo para validar tamanho e SHA-256 antes da restauração.
 
 ```powershell
 python scripts/recuperar_dados_release.py --pasta-downloads "C:/caminho/dos/downloads"
